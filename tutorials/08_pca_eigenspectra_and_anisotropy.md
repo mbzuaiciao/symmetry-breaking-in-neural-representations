@@ -9,21 +9,27 @@ How do we mathematically quantify the geometry and dimensionality of a high-dime
 
 ### 1. Roy & Vetterli Effective Rank
 Let $\sigma_1 \ge \sigma_2 \ge \dots \ge \sigma_r > 0$ be the singular values of $H$. Define the normalized singular value probability distribution:
+
 $$
 p_i = \frac{\sigma_i}{\sum_{j=1}^r \sigma_j}
 $$
+
 The Shannon entropy of $p$ is $H(p) = -\sum_{i=1}^r p_i \ln p_i$. The **effective rank** is:
+
 $$
 \text{erank}(H) = \exp(H(p))
 $$
+
 - Bounds: $1 \le \text{erank}(H) \le \min(N, d)$.
 - Continuous, differentiable, and robust to small noise singular values.
 
 ### 2. Participation Ratio (PR)
 Let $\lambda_1, \dots, \lambda_d$ be the eigenvalues of the sample covariance matrix $\Sigma$:
+
 $$
 \text{PR}(\Sigma) = \frac{\left( \sum_{i=1}^d \lambda_i \right)^2}{\sum_{i=1}^d \lambda_i^2} = \frac{\text{Tr}(\Sigma)^2}{\text{Tr}(\Sigma^2)}
 $$
+
 - If variance is evenly distributed across all $d$ directions: $\text{PR} = d$.
 - If variance is concentrated along 1 direction: $\text{PR} = 1$.
 

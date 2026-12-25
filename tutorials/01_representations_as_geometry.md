@@ -18,21 +18,25 @@ $$
 
 ### Centered Covariance Matrix
 Let $\tilde{H} = H - \frac{1}{N} \mathbf{1}\mathbf{1}^T H$ denote the mean-centered activation matrix. The sample covariance is:
+
 $$
 \Sigma = \frac{1}{N - 1} \tilde{H}^T \tilde{H} \in \mathbb{R}^{d \times d}
 $$
 
 ### Gram (Kernel) Matrix
 The sample Gram matrix measures pairwise inner products between sample representations:
+
 $$
 K = H H^T \in \mathbb{R}^{N \times N}, \quad K_{ij} = \langle h(x_i), h(x_j) \rangle
 $$
 
 ### Principal Component Analysis (PCA) & Eigenspectra
 Eigendecomposition of the covariance matrix:
+
 $$
 \Sigma = V \Lambda V^T = \sum_{k=1}^d \lambda_k v_k v_k^T
 $$
+
 where $\lambda_1 \ge \lambda_2 \ge \dots \ge \lambda_d \ge 0$ are the eigenvalues, and $v_k$ are orthonormal principal directions.
 
 ---

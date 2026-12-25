@@ -18,7 +18,9 @@ The **Manifold Hypothesis** posits that real-world high-dimensional data (e.g. n
 ## 3. Representation Warping Through Layers
 
 Deep networks untangle complex, entangled manifolds by applying non-linear transformations:
+
 $$
 \mathcal{M}_0 \xrightarrow{f_1} \mathcal{M}_1 \xrightarrow{f_2} \dots \xrightarrow{f_L} \mathcal{M}_L
 $$
+
 In early layers, manifolds for distinct classes are tightly intertwined. In penultimate layers, they are separated and flattened into linearly separable clusters.

@@ -15,9 +15,11 @@ Empirical tracking across multiple seeds (Experiment B) reveals a characteristic
 ## 2. Bifurcation Diagram and Mathematical Modeling
 
 We can model the effective gradient flow of the order parameter near the critical point as a pitchfork bifurcation:
+
 $$
 \frac{dm}{dt} = \alpha(t) m - \beta m^3 + \xi(t)
 $$
+
 where $\alpha(t)$ is the curvature along the symmetry-breaking direction, $\beta > 0$ provides saturation, and $\xi(t)$ is SGD gradient noise.
 - When $\alpha(t) < 0$: $m = 0$ is a stable fixed point (symmetric phase).
 - When $\alpha(t) > 0$: $m = 0$ becomes unstable, and two stable fixed points $m^* = \pm \sqrt{\alpha / \beta}$ emerge.

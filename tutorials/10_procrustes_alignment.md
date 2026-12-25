@@ -16,7 +16,7 @@ Expanding the Frobenius norm squared:
 $$
 \|X_1 R - X_2\|_F^2 = \text{Tr}(R^T X_1^T X_1 R) - 2 \text{Tr}(X_2^T X_1 R) + \text{Tr}(X_2^T X_2)
 $$
-Because $\text{Tr}(R^T X_1^T X_1 R) = \text{Tr}(X_1^T X_1)$ is constant for orthogonal $R$, minimizing the distance is equivalent to **maximizing the cross-covariance trace**:
+Because $`\text{Tr}(R^T X_1^T X_1 R) = \text{Tr}(X_1^T X_1)`$ is constant for orthogonal $R$, minimizing the distance is equivalent to **maximizing the cross-covariance trace**:
 $$
 \max_{R \in O(d)} \text{Tr}((X_1^T X_2)^T R)
 $$
@@ -26,10 +26,13 @@ $$
 ## 3. Exact Closed-Form SVD Solution
 
 Let $M = X_1^T X_2 \in \mathbb{R}^{d \times d}$ be the cross-covariance matrix. Compute its Singular Value Decomposition (SVD):
+
 $$
 M = U \Sigma V^T
 $$
+
 The optimal orthogonal Procrustes rotation matrix is:
+
 $$
 R^* = U V^T
 $$

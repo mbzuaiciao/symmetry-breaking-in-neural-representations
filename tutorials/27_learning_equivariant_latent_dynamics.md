@@ -5,7 +5,7 @@
 A neural latent world model consists of:
 1. **Encoder**: $z_t = E(x_t)$
 2. **Transition Model**: $\hat{z}_{t+1} = T(z_t)$
-3. **Decoder / Predictor**: $\hat{x}_{t+1} = D(\hat{z}_{t+1})$
+3. **Decoder / Predictor**: $`\hat{x}_{t+1} = D(\hat{z}_{t+1})`$
 
 ---
 

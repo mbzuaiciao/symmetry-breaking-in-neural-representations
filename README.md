@@ -56,7 +56,7 @@ All mathematical metrics are implemented from first principles in `src/symmetry_
    $$m = \frac{1}{N} \sum_{i=1}^N y_i \langle h(x_i), v_{\text{sym}} \rangle$$
 6. **Neural Collapse Metrics (NC1, NC2, NC3)**:
    - NC1 (Variability Collapse): $\text{Tr}(\Sigma_W \Sigma_B^\dagger) / C$
-   - NC2 (Simplex ETF Angle Equiangularity): $\text{Var}(\langle \tilde{\mu}_c, \tilde{\mu}_{c'} \rangle)$
+   - NC2 (Simplex ETF Angle Equiangularity): $`\text{Var}(\langle \tilde{\mu}_c, \tilde{\mu}_{c'} \rangle)`$
    - NC3 (Duality): $\frac{1}{C}\sum (1 - \cos(w_c, \tilde{\mu}_c))$
 
 ---

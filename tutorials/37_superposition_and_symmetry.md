@@ -3,9 +3,11 @@
 ## 1. What Is Superposition?
 
 **Superposition** (Elhage et al., 2022; Anthropic) describes the phenomenon where a neural network represents $M > d$ features in a $d$-dimensional activation space by exploiting feature sparsity:
+
 $$
 h = \sum_{i=1}^M c_i f_i \in \mathbb{R}^d
 $$
+
 where $f_i$ are quasi-orthogonal unit feature vectors.
 
 ---

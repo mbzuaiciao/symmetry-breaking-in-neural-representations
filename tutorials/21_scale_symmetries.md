@@ -3,10 +3,12 @@
 ## 1. Positive Homogeneity and Scaling Invariance
 
 An activation function $\sigma$ is **positive homogeneous of degree 1** if:
+
 $$
 \sigma(c \cdot z) = c \cdot \sigma(z), \quad \forall c > 0
 $$
-Examples: ReLU ($\max(0, z)$), LeakyReLU.
+
+Examples: ReLU ($`\max(0, z)`$), LeakyReLU.
 
 ---
 
@@ -17,6 +19,7 @@ $$
 W_l \mapsto D W_l, \quad b_l \mapsto D b_l, \quad W_{l+1} \mapsto W_{l+1} D^{-1}
 $$
 The output is identically preserved:
+
 $$
 f_{\text{rescaled}}(x) = W_{l+1} D^{-1} \sigma(D W_l x + D b_l) = W_{l+1} D^{-1} D \sigma(W_l x + b_l) = f(x)
 $$
