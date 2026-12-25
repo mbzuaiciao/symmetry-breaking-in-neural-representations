@@ -9,9 +9,11 @@ To scientifically quantify symmetry breaking, we cannot rely on qualitative visu
 
 ### 1. Mean Signed Activation Projection
 For binary classification with labels $y_i \in \{-1, +1\}$ and symmetry-breaking axis $v \in \mathbb{R}^d$:
+
 $$
 m_{\text{proj}} = \frac{1}{N} \sum_{i=1}^N y_i \langle h(x_i), v \rangle
 $$
+
 - $m = 0$: Unpolarized / symmetric representation.
 - $m \ne 0$: Polarized representation aligned along axis $v$.
 
@@ -23,14 +25,17 @@ $$
 
 ### 3. Covariance Eigenvalue Splitting
 In a fully symmetric state, orthogonal symmetric modes share degenerate eigenvalues ($\lambda_1 = \lambda_2$). Symmetry breaking lifts this degeneracy:
+
 $$
 \Delta \lambda = \lambda_1 - \lambda_2 > 0
 $$
 
 ### 4. Covariance Anisotropy Index
+
 $$
 \mathcal{A} = \frac{\lambda_{\max} - \bar{\lambda}}{\sum_{i=1}^d \lambda_i} \in [0, 1]
 $$
+
 Measures concentration of variance along the dominant symmetry-breaking mode.
 
 ---

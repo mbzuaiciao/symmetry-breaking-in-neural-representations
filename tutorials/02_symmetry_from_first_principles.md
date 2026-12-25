@@ -44,13 +44,13 @@ Note that invariance is a special case of equivariance where $\rho_{\mathcal{Y}}
 ### Permutations ($S_n$)
 - $\rho(\pi) (x_1, \dots, x_n) = (x_{\pi(1)}, \dots, x_{\pi(n)})$.
 - Invariant function: $f(x) = \sum_{i=1}^n x_i$ or $\max(x)$.
-- Equivariant function: Transformer self-attention without positional encodings ($f(\pi x) = \pi f(x)$).
+- Equivariant function: Transformer self-attention without positional encodings ($`f(\pi x) = \pi f(x)`$).
 
 ---
 
 ## 5. What Does It Mean in a Neural Network?
 A neural network is a composition of layers: $f = f_L \circ f_{L-1} \circ \dots \circ f_1$.
-- If each intermediate layer $f_l$ is equivariant ($\rho_{l}(g) f_l(h) = f_l(\rho_{l-1}(g) h)$), the entire network is equivariant.
+- If each intermediate layer $f_l$ is equivariant ($`\rho_{l}(g) f_l(h) = f_l(\rho_{l-1}(g) h)`$), the entire network is equivariant.
 - Placing a pooling/invariant layer at the end yields an end-to-end invariant network.
 
 ---

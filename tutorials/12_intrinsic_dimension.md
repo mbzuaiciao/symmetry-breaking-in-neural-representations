@@ -14,9 +14,11 @@ Neural representations live in a high-dimensional ambient space $\mathbb{R}^d$ (
 
 ### 2. Nearest Neighbor / Manifold Estimators (TWO-NN)
 Based on the ratio of distances to the second and first nearest neighbors:
+
 $$
 \mu_i = \frac{r_{i, 2}}{r_{i, 1}}
 $$
+
 Under the assumption of local Poisson point processes, the cumulative distribution function of $\mu$ yields maximum likelihood estimates of local manifold dimension.
 
 ---

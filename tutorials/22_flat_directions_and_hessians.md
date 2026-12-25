@@ -2,10 +2,12 @@
 
 ## 1. The Loss Hessian Matrix
 
-Let $\mathcal{L}(\theta)$ be the empirical loss. The Hessian matrix $H_{\mathcal{L}} \in \mathbb{R}^{P \times P}$ (where $P = \dim(\theta)$) measures local curvature:
+Let $\mathcal{L}(\theta)$ be the empirical loss. The Hessian matrix $H_{\mathcal{L}} \in \mathbb{R}^{P \times P}$ (where $`P = \dim(\theta)`$) measures local curvature:
+
 $$
 H_{ij} = \frac{\partial^2 \mathcal{L}}{\partial \theta_i \partial \theta_j}
 $$
+
 Eigendecomposition: $H_{\mathcal{L}} v_k = \lambda_k v_k$.
 
 ---

@@ -3,9 +3,11 @@
 ## 1. Group Actions Generate Homogeneous Manifolds
 
 When a continuous Lie group $G$ acts transitively on a point $x_0 \in \mathbb{R}^d$, the orbit forms a smooth homogeneous manifold:
+
 $$
 \mathcal{M} = G \cdot x_0 \cong G / G_{x_0}
 $$
+
 where $G_{x_0}$ is the stabilizer subgroup.
 
 Examples:
